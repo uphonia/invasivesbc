@@ -72,8 +72,8 @@ export function SingleSelect<T extends FieldValues>({
   }, [activityDate, name, disabled, trigger]);
   return (
     <Controller
-      disabled={disabled}
       name={name}
+      disabled={disabled}
       control={control}
       rules={{
         ...rules,
